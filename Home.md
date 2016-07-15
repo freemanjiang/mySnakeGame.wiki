@@ -1,6 +1,8 @@
 Welcome to the mySnakeGame wiki!
 
 This project need u8glib and LinkedList library.
+* https://github.com/olikraus/u8glib
+* https://github.com/ivanseidel/LinkedList
 
 与0.96寸OLED屏(7线，SPI)连接方法：
 * Adruino	=	OLED
