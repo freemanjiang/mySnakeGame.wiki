@@ -1,0 +1,16 @@
+Welcome to the mySnakeGame wiki!
+
+This project need u8glib and LinkedList library.
+
+与0.96寸OLED屏(7线，SPI)连接方法：
+Adruino	=	OLED
+13		=	D0(CLK)
+11		=	D1(MOSI)
+10		=	CS
+9		=	DC
+REST		=	RES
+
+按键电路：
+
+![](https://github.com/freemanjiang/mySnakeGame/blob/master/%E5%A4%9A%E6%8C%89%E9%94%AE%E5%85%B1%E4%BA%AB%E4%B8%80%E4%B8%AA%E5%A4%96%E9%83%A8%E4%B8%AD%E6%96%AD_%E5%9B%BE%E7%A4%BA.png?raw=true)
+![](https://github.com/freemanjiang/mySnakeGame/blob/master/%E5%A4%9A%E6%8C%89%E9%94%AE%E5%85%B1%E4%BA%AB%E4%B8%80%E4%B8%AA%E5%A4%96%E9%83%A8%E4%B8%AD%E6%96%AD_bb.png?raw=true)
